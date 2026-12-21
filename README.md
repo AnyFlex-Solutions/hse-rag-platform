@@ -4,7 +4,7 @@
 
 ## Участники команды
 
-
+- Куренков Дмитрий Александрович, dakurenkov@edu.hse.ru, GitHub: KurenkovDmitry
 
 ## Запуск
 
